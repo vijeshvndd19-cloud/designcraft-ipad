@@ -40,7 +40,7 @@ jobs:
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: apps/designcraft-web/dist
+          path: dist/web
   deploy:
     environment:
       name: github-pages
